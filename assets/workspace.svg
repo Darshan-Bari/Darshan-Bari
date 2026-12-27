@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 150" width="1440" height="450" role="img" aria-labelledby="title desc">
   <title id="title">Darshan Bari</title>
-  <desc id="desc">Darshan Bari in hand lettering beside a cat watching the sunset from a desk. The stars above the name map 128 days of GitHub contributions from December 28, 2025 through December 26, 2026. Each column is a week. Brighter stars mark busier days.</desc>
+  <desc id="desc">The name Darshan Bari appears beside a cat watching the sunset from a desk. The stars above the name map 128 days of GitHub contributions from December 28, 2025 through December 26, 2026. Each column is a week. Brighter stars mark busier days.</desc>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
       <stop stop-color="#362472"/>
@@ -207,27 +207,8 @@
       <path fill="#312047" d="M-10-2h25v6h-2v13h-2v2H-6v-2h-2V4h-2z"/>
       <path fill="#96527e" d="M-10-2h25v2h-22v3h-3zm2 6h3v12h-3z"/>
     </g>
-    <!-- Hand lettering in local pen coordinates, with the baseline at y=0. -->
-    <g id="signature" aria-label="Darshan Bari" transform="translate(26 93) rotate(-3) scale(.48 .57)"
-       fill="none" stroke="#fff2dc" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" shape-rendering="geometricPrecision">
-      <!-- Darshan -->
-      <path d="M0 -37 C9 -55 64 -66 59 -39 C55 -17 19 4 1 3 Q-6 2 3 -6"/>
-      <path d="M23 -45 Q17 -28 6 2" stroke-width="5"/>
-      <path d="M76 -19 C70 -31 49 -10 52 -1 C56 6 71 -11 78 -23 C73 -11 69 6 81 -1 Q87 -5 93 -17
-               M95 -22 L87 0 Q105 -29 112 -23 L111 -18"/>
-      <path d="M137 -22 C140 -32 113 -20 119 -14 C123 -10 135 -7 127 -2 C121 2 109 1 112 -2 Q113 -4 118 -4"/>
-      <path d="M141 -10 C163 -29 179 -60 168 -54 C159 -49 147 -16 142 0 C151 -13 170 -35 166 -17 C164 -8 161 7 177 -6"/>
-      <path d="M200 -20 C194 -32 173 -11 176 -2 C180 5 195 -12 202 -24 C197 -12 193 5 205 -2 L216 -14
-               M219 -22 L211 0 C220 -13 239 -35 235 -17 C231 -3 231 6 248 -6"/>
-      <!-- Bari -->
-      <g transform="translate(10 0)">
-        <path d="M289 -46 Q280 -21 272 1" stroke-width="5"/>
-        <path d="M268 -39 C284 -59 337 -66 318 -43 Q311 -34 286 -27 C323 -36 332 -19 302 -4 C287 4 266 6 267 -1 Q267 -3 275 -6"/>
-        <path d="M345 -20 C339 -32 318 -11 321 -2 C325 5 340 -12 347 -24 C342 -12 338 5 350 -2 Q356 -6 362 -18
-                 M364 -23 L356 -1 Q374 -30 382 -24 L381 -19"/>
-        <path d="M395 -22 C390 -11 384 2 394 0 Q400 -1 412 -11"/>
-        <path d="M401 -37l1 -2" stroke-width="5"/>
-      </g>
-    </g>
+    <text x="22" y="85" fill="#fff2dc" font-family="system-ui, 'Segoe UI', Arial, sans-serif"
+          font-size="36" font-weight="600" letter-spacing="-.9" textLength="202"
+          lengthAdjust="spacingAndGlyphs">Darshan Bari</text>
   </g>
 </svg>
