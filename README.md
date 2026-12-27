@@ -1,14 +1,7 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/workspace.svg#still">
-  <img src="assets/workspace.svg" width="100%" alt="Darshan Bari’s pixel-art workspace at sunset. The stars above the name map 128 days of GitHub activity.">
+  <img src="assets/workspace.svg" width="100%" alt="Darshan Bari’s workspace at sunset. Each star above his name marks a day he contributed on GitHub.">
 </picture>
-
-<details>
-<summary>✨ Can you spot my contribution graph?</summary>
-
-Look above my name. Each column is a week, and each star is a day I contributed on GitHub. Brighter stars mark busier days. I mapped **128 active days** from December 28, 2025 through December 26, 2026.
-
-</details>
 
 ### About me
 
