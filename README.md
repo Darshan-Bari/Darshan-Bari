@@ -10,14 +10,12 @@ Look above my name. Each column is a week, and each star is a day I contributed 
 
 </details>
 
-### Hey, I’m Darshan 👋
+### About me
 
-I’m a computer science student. My least favorite data structure is **the queue at the print shop**. So I built a tool that lets students upload files and check their place in line from anywhere.
-
-I build APIs with **FastAPI**, practice algorithms in **C++**, and make 3D models in **Blender**.
+I’m Darshan Bari, a computer science student focused on backend development. I build web APIs with **Python** and **FastAPI**. I study data structures and algorithms in **C++** to understand how they affect a program’s speed and memory use. I love brainstorming ideas for new projects and turning them into working prototypes.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,js,react,fastapi,git,linux,bash,blender&amp;theme=dark" width="440" alt="Python, C++, JavaScript, React, FastAPI, Git, Linux, Bash, Blender">
+  <img src="https://skillicons.dev/icons?i=py,cpp,js,react,fastapi,git,linux,bash&amp;theme=dark" width="390" alt="Python, C++, JavaScript, React, FastAPI, Git, Linux, Bash">
 </p>
 
 ### GitHub activity
